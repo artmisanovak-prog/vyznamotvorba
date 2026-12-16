@@ -1,1 +1,55 @@
-# vyznamotvorba
+# Významotvorba
+
+Autorka: Michaela Nováková. Pracovní prostředí pro autorský experiment s významotvorbou, pro lidi a modely.
+
+## Navigace
+
+- [Rozcestník – GitHub Pages](https://artmisanovak-prog.github.io/vyznamotvorba/)
+- [Zdroj rozcestníku](index.html)
+- [Ilustrace](doma/ilustrace/)
+- [Křivé pohádky](doma/kriva_pohadka/)
+- [Mapy](doma/mapa/) – stávající soubory, dosud neověřené jako funkční nástroje.
+
+## Materiál
+
+Křivá pohádka: performativní a polyfonní zhuštěná sémantická jednotka ve formě pohádky. Dívka = řeč. Zvíře = porucha, jev, entita. Text = jazyk. Embeddingy jsou další datová reprezentace, nikoli podmínka fungování prostředí.
+
+| Karta | Ilustrace | Křivá pohádka |
+|---|---|---|
+| Čáp | [JPG](doma/ilustrace/cap.jpg) |  |
+| Drak | [JPG](doma/ilustrace/drak.jpg) |  |
+| Had | [JPG](doma/ilustrace/had.jpg) |  |
+| Husy | [JPG](doma/ilustrace/husy.jpg) |  |
+| Hvězdice | [JPG](doma/ilustrace/hvezdice.jpg) |  |
+| Hyena | [JPG](doma/ilustrace/hyena.jpg) |  |
+| Jednorožec | [JPG](doma/ilustrace/jednorozec.jpg) |  |
+| Klíště | [JPG](doma/ilustrace/kliste.jpg) |  |
+| Kocour | [JPG](doma/ilustrace/kocour.jpg) | [TXT](doma/kriva_pohadka/kocour.txt) |
+| Kozel | [JPG](doma/ilustrace/kozel.jpg) |  |
+| Krávy | [JPG](doma/ilustrace/kravy.jpg) |  |
+| Krokodýl | [JPG](doma/ilustrace/krokodyl.jpg) |  |
+| Lemur | [JPG](doma/ilustrace/lemur.jpg) |  |
+| Liška | [JPG](doma/ilustrace/liska.jpg) |  |
+| Motýl | [JPG](doma/ilustrace/motyl.jpg) |  |
+| Myš | [JPG](doma/ilustrace/mys.jpg) |  |
+| Netopýr | [JPG](doma/ilustrace/netopyr.jpg) |  |
+| Osel | [JPG](doma/ilustrace/osel.jpg) |  |
+| Panda | [JPG](doma/ilustrace/panda.jpg) |  |
+| Parohy | [JPG](doma/ilustrace/parohy.jpg) |  |
+| Páv | [JPG](doma/ilustrace/pav.jpg) |  |
+| Pavouk | [JPG](doma/ilustrace/pavouk.jpg) |  |
+| Plameňák | [JPG](doma/ilustrace/plamenak.jpg) |  |
+| Prase | [JPG](doma/ilustrace/prase.jpg) |  |
+| Ryba | [JPG](doma/ilustrace/ryba.jpg) | [TXT](doma/kriva_pohadka/ryba.txt) |
+| Slon | [JPG](doma/ilustrace/slon.jpg) |  |
+| Tygr | [JPG](doma/ilustrace/tygr.jpg) |  |
+| Veverka | [JPG](doma/ilustrace/veverka.jpg) |  |
+| Vlk | [JPG](doma/ilustrace/vlk.jpg) |  |
+| Zaječice | [JPG](doma/ilustrace/zajic.jpg) | [TXT](doma/kriva_pohadka/zajic.txt) |
+| Želva | [JPG](doma/ilustrace/zelva.jpg) |  |
+| Žížala | [JPG](doma/ilustrace/zizala.jpg) |  |
+| Žralok | [JPG](doma/ilustrace/zralok.jpg) |  |
+
+## Stav projektu – 16. 12. 2026
+
+Rozcestník v češtině s vyhledáváním a odkazy na existující materiál. Původní soubory zachovány. Ilustrace Pavouka z kořene zkopírována do složky ilustrací. Chybějící texty budou doplněny z autorských zdrojů. Pracovní karty, historie, stavy, správa localStorage, kognitivní mapa, připojení modelů a jazykový přepínač zatím nejsou implementovány. Při doplnění nástrojů a dat aktualizovat README i rozcestník. Koncepci určuje autorka; nevkládat domnělé interpretace jako původní data. Ostatní repozitáře používat pouze jako zdroje, bez úprav.
