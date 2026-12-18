@@ -1,0 +1,41 @@
+name: Kontrola Významotvorby
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kontrakt:
+    name: Kontrakt a funkční testy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Kontrola původních dat a geometrie
+        run: python3 doma/funkce/over_kontrakt.py
+      - name: Kontrola původní základny
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, hashlib
+          from pathlib import Path
+          base = json.loads(subprocess.check_output(["git","show","5811c9847b33bcd1d74c03c0ca4cc6dfc048b742:doma/konfigurace/kontrakt.json"]))
+          current = json.loads(Path("doma/konfigurace/kontrakt.json").read_text())
+          assert current["geometrie"] == base["geometrie"], "Změněná autorská geometrie"
+          assert current["autorské_principy"] == base["autorské_principy"], "Změněné autorské principy"
+          entries = {x["cesta"]:x for x in current["chráněné_originály"]}
+          for a in base["chráněné_originály"]:
+              assert entries.get(a["cesta"]) == a, "Změněná evidence originálu: " + a["cesta"]
+              b = Path(a["cesta"]).read_bytes()
+              assert hashlib.sha1(b"blob "+str(len(b)).encode()+bytes([0])+b).hexdigest() == a["git_blob_sha1"], a["cesta"]
+          print("Původní základna zachována.")
+          PY
+      - name: Testy datové vrstvy
+        run: |
+          if [ -f doma/testy/data.test.mjs ]; then
+            node --test doma/testy/data.test.mjs
+          else
+            echo "Datová vrstva zatím není implementována."
+          fi
