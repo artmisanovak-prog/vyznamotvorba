@@ -2,17 +2,21 @@
 
 Autorka: Michaela Nováková. Pracovní prostředí pro autorský experiment s významotvorbou, pro lidi a modely.
 
+## Pokyny pro pokračování práce
+
+Před jakoukoli změnou přečíst [AGENTS.md](AGENTS.md), [pracovní kontrakt JSON](doma/konfigurace/kontrakt.json), [architekturu a návaznosti](doma/dokumentace/architektura.md) a [průběžný plán s odškrtáváním](doma/dokumentace/plan.md). Kontrola původních dat a geometrie: `python3 doma/funkce/over_kontrakt.py`. Skript je uložený, dosud nebyl spuštěn nad skutečným checkoutem. Tyto soubory jsou dokumentací a konfiguračním základem, nikoli hotovým pracovním prostředím.
+
 ## Navigace
 
 - [Rozcestník – GitHub Pages](https://artmisanovak-prog.github.io/vyznamotvorba/)
 - [Zdroj rozcestníku](index.html)
 - [Ilustrace](doma/ilustrace/)
 - [Křivé pohádky](doma/kriva_pohadka/)
-- [Mapy](doma/mapa/) – stávající soubory, dosud neověřené jako funkční nástroje.
+- [Mapy](doma/mapa/) – tři jednobajtové soubory, nikoli hotové mapy.
 
 ## Materiál
 
-Křivá pohádka: performativní a polyfonní zhuštěná sémantická jednotka ve formě pohádky. Dívka = řeč. Zvíře = porucha, jev, entita. Text = jazyk. Embeddingy jsou další datová reprezentace, nikoli podmínka fungování prostředí.
+Křivá pohádka: performativní a polyfonní zhuštěná sémantická jednotka ve formě pohádky. Dívka = řeč. Zvíře je ztělesnění a nositel určité poruchy řeči; porucha jako jev a entita. Ručně kreslený text je jazyk i obraz. Gap je čtvrtý rovnocenný prvek a aktivně používané médium zápisu. Embeddingy jsou další datová reprezentace, nikoli podmínka fungování prostředí.
 
 | Karta | Ilustrace | Křivá pohádka |
 |---|---|---|
@@ -53,3 +57,7 @@ Křivá pohádka: performativní a polyfonní zhuštěná sémantická jednotka 
 ## Stav projektu – 16. 12. 2026
 
 Rozcestník v češtině s vyhledáváním a odkazy na existující materiál. Původní soubory zachovány. Ilustrace Pavouka z kořene zkopírována do složky ilustrací. Chybějící texty budou doplněny z autorských zdrojů. Pracovní karty, historie, stavy, správa localStorage, kognitivní mapa, připojení modelů a jazykový přepínač zatím nejsou implementovány. Při doplnění nástrojů a dat aktualizovat README i rozcestník. Koncepci určuje autorka; nevkládat domnělé interpretace jako původní data. Ostatní repozitáře používat pouze jako zdroje, bez úprav.
+
+## Stav – 18. 12. 2026
+
+Přidány instrukce pro modely, pracovní kontrakt, architektura, průběžný plán a kontrolní skript. Původní materiál beze změny. Nové pracovní nástroje nebyly v této změně implementovány. Stav dalších kroků vést v plánu a README aktualizovat při každém dokončení.

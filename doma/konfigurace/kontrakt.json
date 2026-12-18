@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "datum": "2026-12-18",
+  "status": "pracovni_technicky_kontrakt",
+  "autorka": "Michaela Nováková",
+  "repozitář": "artmisanovak-prog/vyznamotvorba",
+  "jazyk": {
+    "rozhraní": "cs",
+    "originál": "cs",
+    "překlady": "samostatné reprezentace",
+    "přepínač": "plánován"
+  },
+  "autorské_principy": {
+    "dívka": "řeč",
+    "zvíře": "ztělesnění a nositel určité poruchy řeči; porucha jako jev a entita",
+    "text": "ručně kreslený text je jazyk i obraz",
+    "gap": "rovnocenný čtvrtý prvek; aktivně používané médium zápisu poruch; v autorské koncepci nezbytná podmínka vzniku významu",
+    "křivá_pohádka": "performativní a polyfonní zhuštěná sémantická jednotka; řečí je samotné vyprávění; forma textu dělá to, o čem mluví",
+    "myš": "nehodnotí, nerozhoduje; poruchy nejsou určeny k opravě",
+    "embeddingy": "další reprezentace téhož jevu, nepovinná; notebook mimo realizaci prostředí"
+  },
+  "geometrie": {
+    "orientace": {
+      "západ": 0,
+      "jih": 90,
+      "východ": 180,
+      "sever": 270
+    },
+    "úhly": [
+      {
+        "stupně": 0,
+        "název": "Analytický"
+      },
+      {
+        "stupně": 30,
+        "název": "Kulturní"
+      },
+      {
+        "stupně": 60,
+        "název": "Filozofický"
+      },
+      {
+        "stupně": 90,
+        "název": "Naivní"
+      },
+      {
+        "stupně": 120,
+        "název": "Jazykový"
+      },
+      {
+        "stupně": 150,
+        "název": "Metaforický"
+      },
+      {
+        "stupně": 180,
+        "název": "Asociační"
+      },
+      {
+        "stupně": 210,
+        "název": "Introspektivní"
+      },
+      {
+        "stupně": 240,
+        "název": "Ironický"
+      },
+      {
+        "stupně": 270,
+        "název": "Groteskní"
+      },
+      {
+        "stupně": 300,
+        "název": "Absurdní"
+      },
+      {
+        "stupně": 330,
+        "název": "Surrealistický"
+      }
+    ],
+    "vrstevnice": [
+      "PORUCHA ŘEČI",
+      "JAZYK",
+      "AKCE",
+      "JEV",
+      "STAV",
+      "ENTITA",
+      "SYMBOL",
+      "ZÁKON",
+      "PROSTŘEDÍ",
+      "ROLE",
+      "ČAS"
+    ],
+    "poloměr": null,
+    "metrika_vrstevnic": null,
+    "automatické_přiřazování_významu": false
+  },
+  "implementace": {
+    "režimy": [
+      "tvořím",
+      "analyzuji"
+    ],
+    "pilot": "zajic",
+    "původní_materiál_bez_přepisu": true,
+    "ostatní_repozitáře": "pouze čtení",
+    "bez_povinného_placeného_API": true,
+    "společné_identifikátory": true,
+    "společné_funkce": true,
+    "import_export": true,
+    "verze_formátů": true,
+    "stav_a_historie": true,
+    "rozhodnutí_o_pořadí": "autorka",
+    "status": "plánované, ne implementované"
+  },
+  "otevřené_otázky": [
+    "metrika a poloměr vrstevnic",
+    "formální definice dalších topologických vztahů",
+    "způsob formalizace mechanismů",
+    "přímé připojení modelu a jeho runtime",
+    "překlad embeddingů",
+    "účinek instrukce o latentním prostoru"
+  ],
+  "chráněné_originály": [
+    {
+      "cesta": "doma/ilustrace/cap.jpg",
+      "git_blob_sha1": "3c195e1af19da8cb7e477dd52af885587b5d5b19",
+      "velikost": 1057183
+    },
+    {
+      "cesta": "doma/ilustrace/drak.jpg",
+      "git_blob_sha1": "3976e64c7e3df7b7f7e0b7c2de5369a1d4c7714c",
+      "velikost": 1255641
+    },
+    {
+      "cesta": "doma/ilustrace/had.jpg",
+      "git_blob_sha1": "d362053c2874d41da4659cc6e847fad0c8ab0b33",
+      "velikost": 1009221
+    },
+    {
+      "cesta": "doma/ilustrace/husy.jpg",
+      "git_blob_sha1": "90911bd12d704f9b447f8cb0d597a71591742033",
+      "velikost": 825712
+    },
+    {
+      "cesta": "doma/ilustrace/hvezdice.jpg",
+      "git_blob_sha1": "54f7ad9b8ce6dd314d65afbef3558ef2d7a38ee1",
+      "velikost": 1244850
+    },
+    {
+      "cesta": "doma/ilustrace/hyena.jpg",
+      "git_blob_sha1": "bf93ad85d5dc30dacbbe24ab534bb3632a40fbeb",
+      "velikost": 1137154
+    },
+    {
+      "cesta": "doma/ilustrace/jednorozec.jpg",
+      "git_blob_sha1": "a09a74346e51cb11e86afdb8fad0c2f7f85b1c80",
+      "velikost": 1142546
+    },
+    {
+      "cesta": "doma/ilustrace/kliste.jpg",
+      "git_blob_sha1": "3eb28517f76b758886f8ff921f64a2ae6cf6de4d",
+      "velikost": 846588
+    },
+    {
+      "cesta": "doma/ilustrace/kocour.jpg",
+      "git_blob_sha1": "a8473a011386cd17ce6e3998d9a0385fedab3008",
+      "velikost": 1125755
+    },
+    {
+      "cesta": "doma/ilustrace/kozel.jpg",
+      "git_blob_sha1": "3482d64754c1112fcb2eeba971cb863d02d8eb53",
+      "velikost": 1089462
+    },
+    {
+      "cesta": "doma/ilustrace/kravy.jpg",
+      "git_blob_sha1": "7e6caf747567e3dfe211d4d092a7efde964bfda6",
+      "velikost": 1057554
+    },
+    {
+      "cesta": "doma/ilustrace/krokodyl.jpg",
+      "git_blob_sha1": "7957cb247484086e57e8b8fea00ba14c86cdcd89",
+      "velikost": 1243665
+    },
+    {
+      "cesta": "doma/ilustrace/lemur.jpg",
+      "git_blob_sha1": "3c74599b80fb640a767f518086c8e8753d1ea083",
+      "velikost": 1424791
+    },
+    {
+      "cesta": "doma/ilustrace/liska.jpg",
+      "git_blob_sha1": "ab2a452ed47518e4cef351aca5f4a451bf60e75c",
+      "velikost": 1367622
+    },
+    {
+      "cesta": "doma/ilustrace/motyl.jpg",
+      "git_blob_sha1": "e3051bb9f1c89758ede27ca660fadcd78f7efde5",
+      "velikost": 343689
+    },
+    {
+      "cesta": "doma/ilustrace/mys.jpg",
+      "git_blob_sha1": "d8b8442af3f7de4b901421b427cdea3db7a865fb",
+      "velikost": 900369
+    },
+    {
+      "cesta": "doma/ilustrace/netopyr.jpg",
+      "git_blob_sha1": "94c6829dc2e8d68087cd5b985c9df7d0f3cfe62a",
+      "velikost": 835684
+    },
+    {
+      "cesta": "doma/ilustrace/osel.jpg",
+      "git_blob_sha1": "9b35e6500af90b1fc915203c79c553fd13e254bc",
+      "velikost": 1034287
+    },
+    {
+      "cesta": "doma/ilustrace/panda.jpg",
+      "git_blob_sha1": "205a82e39b52061a3bcc5913c6cb524b6dfcaa18",
+      "velikost": 1077741
+    },
+    {
+      "cesta": "doma/ilustrace/parohy.jpg",
+      "git_blob_sha1": "9110912359cee5b7d37ef1a1c5335f16d53bc97c",
+      "velikost": 1006384
+    },
+    {
+      "cesta": "doma/ilustrace/pav.jpg",
+      "git_blob_sha1": "702fd5dd832cec53c5f5584c51511d8cd5c63aed",
+      "velikost": 1231624
+    },
+    {
+      "cesta": "doma/ilustrace/pavouk.jpg",
+      "git_blob_sha1": "1cfbcccbb2c017813acc89491d9654fe855655ce",
+      "velikost": 935560
+    },
+    {
+      "cesta": "doma/ilustrace/plamenak.jpg",
+      "git_blob_sha1": "86979075a37dc91dc9a3e45c0c50c9de8525c877",
+      "velikost": 1015129
+    },
+    {
+      "cesta": "doma/ilustrace/prase.jpg",
+      "git_blob_sha1": "c90860b653cf206fb752fc937b217e2ec0fe7e86",
+      "velikost": 1233266
+    },
+    {
+      "cesta": "doma/ilustrace/ryba.jpg",
+      "git_blob_sha1": "025d6a0f96d053a8197fcd8bf5c7ab7aff8aba7e",
+      "velikost": 884077
+    },
+    {
+      "cesta": "doma/ilustrace/slon.jpg",
+      "git_blob_sha1": "67d2281d8d91e2ce2e608ed6f1e81f4cbf9e7e1e",
+      "velikost": 1125002
+    },
+    {
+      "cesta": "doma/ilustrace/tygr.jpg",
+      "git_blob_sha1": "e741d63ee2a62229cbabb158833bf45331e0e354",
+      "velikost": 964171
+    },
+    {
+      "cesta": "doma/ilustrace/veverka.jpg",
+      "git_blob_sha1": "116469b3ed94c77d792727f2efca927822d931b6",
+      "velikost": 1061334
+    },
+    {
+      "cesta": "doma/ilustrace/vlk.jpg",
+      "git_blob_sha1": "7971d46712dfa6c95e76225cb8555e0228e49c10",
+      "velikost": 1150231
+    },
+    {
+      "cesta": "doma/ilustrace/zajic.jpg",
+      "git_blob_sha1": "9bc874b30cceb28790493e3c525fb485fc5e02ca",
+      "velikost": 1199664
+    },
+    {
+      "cesta": "doma/ilustrace/zelva.jpg",
+      "git_blob_sha1": "b014906d26450fd5885c3f34c8f9155220a8ff88",
+      "velikost": 1228268
+    },
+    {
+      "cesta": "doma/ilustrace/zizala.jpg",
+      "git_blob_sha1": "cf3f2d18339ee0c178efd8c3663de242756140b8",
+      "velikost": 981461
+    },
+    {
+      "cesta": "doma/ilustrace/zralok.jpg",
+      "git_blob_sha1": "e9a47391aa6629948161a5082362d7ef06af6afd",
+      "velikost": 1094583
+    },
+    {
+      "cesta": "doma/kriva_pohadka/kocour.txt",
+      "git_blob_sha1": "a77801e74e209519204cfbbbf1b1afe59e7bf5a6",
+      "velikost": 2459
+    },
+    {
+      "cesta": "doma/kriva_pohadka/ryba.txt",
+      "git_blob_sha1": "c1fb1bf4df2e56c667cd1a19113409a726cbc001",
+      "velikost": 2683
+    },
+    {
+      "cesta": "doma/kriva_pohadka/zajic.txt",
+      "git_blob_sha1": "5adc261f1c02901f58d8b7917faff4cfd0aa6d00",
+      "velikost": 3334
+    }
+  ]
+}
