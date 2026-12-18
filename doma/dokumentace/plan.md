@@ -5,6 +5,8 @@ Aktualizováno 18. 12. 2026. Nejde o povinné pořadí výzkumu. Každá položk
 - [x] Repozitář, český index a README, commit 78dc0170f93d06fa77bd419d7ef0fd9aaffa5946. Ověřen zápis, nikoli běh Pages.
 - [x] Inventář: 33 JPG a 3 TXT (Kocour, Ryba, Zaječice), ověřen strom souborů.
 - [x] Pokyny modelům, pracovní kontrakt, plán, architektura a kontrolní skript (tato dokumentační změna). Neznamená spuštěný systém.
+- [x] Uložit automatický workflow kontroly při push/PR (commit 62af5a14addd84640ab6180216d2ee1b0b0e59c3).
+- [ ] Potvrdit běh Actions a nastavit povinnou ochranu větve, pokud oprávnění dovolí.
 - [ ] Spustit kontrolní skript nad skutečným checkoutem; zaznamenat výsledek.
 - [ ] Ověřit GitHub Pages a navigaci v mobilním prohlížeči.
 - [ ] Doplnit původní texty/ilustrace z doložených zdrojů bez přepisu existujících. Aktualizovat inventář, index, README a kontrolní otisky.
@@ -36,3 +38,9 @@ Embeddingový notebook vytváří autorka samostatně. Překladač embeddingů j
 - 18. 12. 2026: ověřen strom, vytvořena pravidla a pracovní konfigurace. Žádné nové pracovní karty ani výpočetní/modelové funkce; kontrolní skript dosud neověřen nad checkoutem.
 ## Šablona dalšího záznamu
 Datum | úkol | změněné soubory | vstup → výstup | commit | skutečné testy a jejich výsledky | co zbývá | nová rozhodnutí autorky.
+
+## Realizace první pracovní jednotky – 18. 12. 2026
+- [x] Uložen manifest Zaječice a funkce načtení, validace, geometrie, relace a lokálního zápisu; čisté funkce ověřeny při přípravě (orientace, protilehlost, manifest, stav, chybná revize).
+- [x] Uložená karta Zaječice s režimy, ručním záznamem, volitelným textovým fragmentem, úhlem/vrstevnicí, historií změn a importem/exportem. Index a README doplněny.
+- [ ] Ověřit skutečné načtení originálů přes Pages, mobilní výběr textu, obnovu relace, přenos souboru mezi zařízeními a chybové stavy v prohlížeči. Teprve poté zaškrtnout příslušná úplná kritéria výše.
+- [ ] Doplnit obrazový anotátor, další samostatné nástroje a přístup modelu. Bez předstírané implementace.

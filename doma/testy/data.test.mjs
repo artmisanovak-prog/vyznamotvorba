@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {geometry,opposite,neighbors,validateManifest,createSession,validateSession,changeMode,addRecord,saveSession,storageKey} from "../funkce/data.mjs";
+const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),"utf8"));
+const m=read("../data/zajic.json"),c=read("../konfigurace/kontrakt.json"),source=readFileSync(new URL("../kriva_pohadka/zajic.txt",import.meta.url),"utf8"),at="2026-12-18T12:00:00Z";
+test("geometrie: západ, jih, východ, sever a cyklus",()=>{const round=p=>[Math.round(p.x)||0,Math.round(p.y)||0];assert.deepEqual([0,90,180,270].map(x=>round(geometry(x))),[[-1,0],[0,1],[1,0],[0,-1]]);for(let a=0;a<360;a+=30){assert.equal(opposite(opposite(a)),a);assert.equal(neighbors(a)[1],(a+30)%360)}assert.throws(()=>opposite(15))});
+test("manifest: skutečné originály, odmítnutí změny",()=>{validateManifest(m,c);const bad=structuredClone(m);bad.reprezentace[0].cesta="falesny.jpg";assert.throws(()=>validateManifest(bad,c))});
+test("stav a historie, fragment, import",()=>{let s=createSession(m,"r1",at);s=changeMode(s,"tvořím",at);s=addRecord(s,{text:"Poznámka",uhel:0,vrstva:null,fragment:{reprezentace:"zajic-text",verze:s.zdroje["zajic-text"],od:0,do:5,text:source.slice(0,5)}},"z1",at);assert.deepEqual(validateSession(JSON.parse(JSON.stringify(s)),m,c,source),s);const bad=structuredClone(s);bad.zaznamy[0].fragment.text="nesoulad";assert.throws(()=>validateSession(bad,m,c,source));const bad2=structuredClone(s);bad2.udalosti.pop();assert.throws(()=>validateSession(bad2,m,c,source));const bad3=structuredClone(s);bad3.zaznamy[0].uhel=15;assert.throws(()=>validateSession(bad3,m,c,source))});
+test("úložiště: přenos a ochrana před přepsáním",()=>{const map=new Map(),storage={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v)};const s=createSession(m,"r1",at);const raw=saveSession(storage,s,null);assert.equal(storage.getItem(storageKey(s.id)),raw);assert.throws(()=>saveSession(storage,s,null));assert.equal(storage.getItem(storageKey(s.id)),raw)});

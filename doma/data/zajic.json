@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "jev": "zajic",
+  "nazev": "Zaječice",
+  "jazyk": "cs",
+  "reprezentace": [
+    {
+      "id": "zajic-obraz",
+      "typ": "ilustrace",
+      "cesta": "doma/ilustrace/zajic.jpg",
+      "verze": "9bc874b30cceb28790493e3c525fb485fc5e02ca",
+      "velikost": 1199664,
+      "původ": "autorský materiál"
+    },
+    {
+      "id": "zajic-text",
+      "typ": "kriva_pohadka",
+      "cesta": "doma/kriva_pohadka/zajic.txt",
+      "verze": "5adc261f1c02901f58d8b7917faff4cfd0aa6d00",
+      "velikost": 3334,
+      "původ": "autorský materiál"
+    }
+  ]
+}

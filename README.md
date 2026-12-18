@@ -12,6 +12,7 @@ Před jakoukoli změnou přečíst [AGENTS.md](AGENTS.md), [pracovní kontrakt J
 - [Zdroj rozcestníku](index.html)
 - [Ilustrace](doma/ilustrace/)
 - [Křivé pohádky](doma/kriva_pohadka/)
+- [Pracovní karta Zaječice](doma/karty/zajic.html) · [otevřít přes Pages](https://artmisanovak-prog.github.io/vyznamotvorba/doma/karty/zajic.html)
 - [Mapy](doma/mapa/) – tři jednobajtové soubory, nikoli hotové mapy.
 
 ## Materiál
@@ -61,3 +62,9 @@ Rozcestník v češtině s vyhledáváním a odkazy na existující materiál. P
 ## Stav – 18. 12. 2026
 
 Přidány instrukce pro modely, pracovní kontrakt, architektura, průběžný plán a kontrolní skript. Původní materiál beze změny. Nové pracovní nástroje nebyly v této změně implementovány. Stav dalších kroků vést v plánu a README aktualizovat při každém dokončení.
+
+## První pracovní jednotka a automatické kontroly
+
+- [Manifest Zaječice](doma/data/zajic.json), [sdílené funkce](doma/funkce/data.mjs), [testy](doma/testy/data.test.mjs), [workflow](.github/workflows/kontrakt.yml).
+- Karta načítá původní JPG/TXT a ověřuje jejich Git otisky. Umožňuje ruční záznam s volitelným textovým fragmentem, úhlem a vrstevnicí, dva režimy, lokální relace, záznam změn a JSON import/export. Neprovádí interpretaci, neodvozuje mechanismy ani nepřipojuje model.
+- Základní kontrola čistých funkcí provedena při přípravě; automatický běh GitHub Actions a zobrazení Pages v prohlížeči dosud nepotvrzeny. Workflow spouští kontrolu při push a pull requestu; povinné blokování merge vyžaduje samostatné nastavení pravidel větve.
