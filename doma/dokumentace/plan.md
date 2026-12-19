@@ -44,3 +44,7 @@ Datum | úkol | změněné soubory | vstup → výstup | commit | skutečné tes
 - [x] Uložená karta Zaječice s režimy, ručním záznamem, volitelným textovým fragmentem, úhlem/vrstevnicí, historií změn a importem/exportem. Index a README doplněny.
 - [ ] Ověřit skutečné načtení originálů přes Pages, mobilní výběr textu, obnovu relace, přenos souboru mezi zařízeními a chybové stavy v prohlížeči. Teprve poté zaškrtnout příslušná úplná kritéria výše.
 - [ ] Doplnit obrazový anotátor, další samostatné nástroje a přístup modelu. Bez předstírané implementace.
+
+## Doplnění materiálu – 19. 12. 2026
+- [x] Doplněno 36 TXT a 6 JPG z games_gen (zdroj f910c5a9cbf2f9c96c337336181d540c24195420); celkem 39 TXT, 39 JPG. Aktualizovány index, README, inventář a chráněné otisky. Původní soubory zachovány.
+- [ ] Doplnit zbývající originály a přepisy z doložených zdrojů; společnou pohádku Pandy a Vlka nerozdělovat bez autorky.

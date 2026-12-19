@@ -1,0 +1,698 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "artmisanovak-prog/games_gen",
+    "commit": "f910c5a9cbf2f9c96c337336181d540c24195420"
+  },
+  "entries": [
+    {
+      "id": "beran",
+      "nazev": "Beran",
+      "ilustrace": "doma/ilustrace/beran.jpg",
+      "pohadka": "doma/kriva_pohadka/beran.txt",
+      "prepis": null
+    },
+    {
+      "id": "cap",
+      "nazev": "Čáp",
+      "ilustrace": "doma/ilustrace/cap.jpg",
+      "pohadka": "doma/kriva_pohadka/cap.txt",
+      "prepis": null
+    },
+    {
+      "id": "drak",
+      "nazev": "Drak",
+      "ilustrace": "doma/ilustrace/drak.jpg",
+      "pohadka": "doma/kriva_pohadka/drak.txt",
+      "prepis": null
+    },
+    {
+      "id": "had",
+      "nazev": "Had",
+      "ilustrace": "doma/ilustrace/had.jpg",
+      "pohadka": "doma/kriva_pohadka/had.txt",
+      "prepis": null
+    },
+    {
+      "id": "husy",
+      "nazev": "Husy",
+      "ilustrace": "doma/ilustrace/husy.jpg",
+      "pohadka": "doma/kriva_pohadka/husy.txt",
+      "prepis": null
+    },
+    {
+      "id": "hvezdice",
+      "nazev": "Hvězdice",
+      "ilustrace": "doma/ilustrace/hvezdice.jpg",
+      "pohadka": "doma/kriva_pohadka/hvezdice.txt",
+      "prepis": null
+    },
+    {
+      "id": "hyena",
+      "nazev": "Hyeny",
+      "ilustrace": "doma/ilustrace/hyena.jpg",
+      "pohadka": "doma/kriva_pohadka/hyeny.txt",
+      "prepis": null
+    },
+    {
+      "id": "chameleon",
+      "nazev": "Chameleon",
+      "ilustrace": "doma/ilustrace/chameleon.jpg",
+      "pohadka": "doma/kriva_pohadka/chameleon.txt",
+      "prepis": null
+    },
+    {
+      "id": "jednorozec",
+      "nazev": "Jednorožec",
+      "ilustrace": "doma/ilustrace/jednorozec.jpg",
+      "pohadka": "doma/kriva_pohadka/jednorozec.txt",
+      "prepis": null
+    },
+    {
+      "id": "kliste",
+      "nazev": "Klíště",
+      "ilustrace": "doma/ilustrace/kliste.jpg",
+      "pohadka": "doma/kriva_pohadka/kliste.txt",
+      "prepis": null
+    },
+    {
+      "id": "kocour",
+      "nazev": "Kocour",
+      "ilustrace": "doma/ilustrace/kocour.jpg",
+      "pohadka": "doma/kriva_pohadka/kocour.txt",
+      "prepis": null
+    },
+    {
+      "id": "kohout",
+      "nazev": "Kohout",
+      "ilustrace": "doma/ilustrace/kohout.jpg",
+      "pohadka": "doma/kriva_pohadka/kohout.txt",
+      "prepis": null
+    },
+    {
+      "id": "kozel",
+      "nazev": "Kozel",
+      "ilustrace": "doma/ilustrace/kozel.jpg",
+      "pohadka": null,
+      "prepis": null
+    },
+    {
+      "id": "kravy",
+      "nazev": "Krávy",
+      "ilustrace": "doma/ilustrace/kravy.jpg",
+      "pohadka": "doma/kriva_pohadka/kravy.txt",
+      "prepis": null
+    },
+    {
+      "id": "krokodyl",
+      "nazev": "Krokodýl",
+      "ilustrace": "doma/ilustrace/krokodyl.jpg",
+      "pohadka": "doma/kriva_pohadka/krokodyl.txt",
+      "prepis": null
+    },
+    {
+      "id": "lemur",
+      "nazev": "Lemur",
+      "ilustrace": "doma/ilustrace/lemur.jpg",
+      "pohadka": "doma/kriva_pohadka/lemur.txt",
+      "prepis": null
+    },
+    {
+      "id": "liska",
+      "nazev": "Liška",
+      "ilustrace": "doma/ilustrace/liska.jpg",
+      "pohadka": "doma/kriva_pohadka/liska.txt",
+      "prepis": null
+    },
+    {
+      "id": "morsky_konik",
+      "nazev": "Mořský koník",
+      "ilustrace": "doma/ilustrace/morsky_konik.jpg",
+      "pohadka": "doma/kriva_pohadka/morsky_konik.txt",
+      "prepis": null
+    },
+    {
+      "id": "motyl",
+      "nazev": "Motýl",
+      "ilustrace": "doma/ilustrace/motyl.jpg",
+      "pohadka": "doma/kriva_pohadka/motyl.txt",
+      "prepis": null
+    },
+    {
+      "id": "moucha",
+      "nazev": "Moucha",
+      "ilustrace": "doma/ilustrace/moucha.jpg",
+      "pohadka": "doma/kriva_pohadka/moucha.txt",
+      "prepis": null
+    },
+    {
+      "id": "mys",
+      "nazev": "Myš",
+      "ilustrace": "doma/ilustrace/mys.jpg",
+      "pohadka": "doma/kriva_pohadka/mys.txt",
+      "prepis": null
+    },
+    {
+      "id": "netopyr",
+      "nazev": "Netopýr",
+      "ilustrace": "doma/ilustrace/netopyr.jpg",
+      "pohadka": "doma/kriva_pohadka/netopyr.txt",
+      "prepis": null
+    },
+    {
+      "id": "osel",
+      "nazev": "Osel",
+      "ilustrace": "doma/ilustrace/osel.jpg",
+      "pohadka": "doma/kriva_pohadka/osel.txt",
+      "prepis": null
+    },
+    {
+      "id": "panda",
+      "nazev": "Panda",
+      "ilustrace": "doma/ilustrace/panda.jpg",
+      "pohadka": "doma/kriva_pohadka/panda.txt",
+      "prepis": null,
+      "sdilena_pohadka": [
+        "panda",
+        "vlk"
+      ],
+      "poznamka": "Původní společná pohádka o Pandě a Vlkovi, samostatné ilustrace."
+    },
+    {
+      "id": "parohy",
+      "nazev": "Parohy",
+      "ilustrace": "doma/ilustrace/parohy.jpg",
+      "pohadka": "doma/kriva_pohadka/parohy.txt",
+      "prepis": null
+    },
+    {
+      "id": "pav",
+      "nazev": "Páv",
+      "ilustrace": "doma/ilustrace/pav.jpg",
+      "pohadka": "doma/kriva_pohadka/pav.txt",
+      "prepis": null
+    },
+    {
+      "id": "pavouk",
+      "nazev": "Pavouk",
+      "ilustrace": "doma/ilustrace/pavouk.jpg",
+      "pohadka": "doma/kriva_pohadka/pavouk.txt",
+      "prepis": null
+    },
+    {
+      "id": "plamenak",
+      "nazev": "Plameňák",
+      "ilustrace": "doma/ilustrace/plamenak.jpg",
+      "pohadka": "doma/kriva_pohadka/plamenak.txt",
+      "prepis": null
+    },
+    {
+      "id": "prase",
+      "nazev": "Prase",
+      "ilustrace": "doma/ilustrace/prase.jpg",
+      "pohadka": "doma/kriva_pohadka/prase.txt",
+      "prepis": null
+    },
+    {
+      "id": "ryba",
+      "nazev": "Ryba",
+      "ilustrace": "doma/ilustrace/ryba.jpg",
+      "pohadka": "doma/kriva_pohadka/ryba.txt",
+      "prepis": null
+    },
+    {
+      "id": "slon",
+      "nazev": "Slon",
+      "ilustrace": "doma/ilustrace/slon.jpg",
+      "pohadka": "doma/kriva_pohadka/slon.txt",
+      "prepis": null
+    },
+    {
+      "id": "snek",
+      "nazev": "Šnek",
+      "ilustrace": null,
+      "pohadka": "doma/kriva_pohadka/snek.txt",
+      "prepis": null
+    },
+    {
+      "id": "tygr",
+      "nazev": "Tygr",
+      "ilustrace": "doma/ilustrace/tygr.jpg",
+      "pohadka": "doma/kriva_pohadka/tygr.txt",
+      "prepis": null
+    },
+    {
+      "id": "veverka",
+      "nazev": "Veverka",
+      "ilustrace": "doma/ilustrace/veverka.jpg",
+      "pohadka": "doma/kriva_pohadka/veverka.txt",
+      "prepis": null
+    },
+    {
+      "id": "vlk",
+      "nazev": "Vlk",
+      "ilustrace": "doma/ilustrace/vlk.jpg",
+      "pohadka": "doma/kriva_pohadka/vlk.txt",
+      "prepis": null,
+      "sdilena_pohadka": [
+        "panda",
+        "vlk"
+      ],
+      "poznamka": "Původní společná pohádka o Pandě a Vlkovi, samostatné ilustrace."
+    },
+    {
+      "id": "vrabec",
+      "nazev": "Vrabec",
+      "ilustrace": "doma/ilustrace/vrabec.jpg",
+      "pohadka": "doma/kriva_pohadka/vrabec.txt",
+      "prepis": null
+    },
+    {
+      "id": "zajic",
+      "nazev": "Zaječice",
+      "ilustrace": "doma/ilustrace/zajic.jpg",
+      "pohadka": "doma/kriva_pohadka/zajic.txt",
+      "prepis": null
+    },
+    {
+      "id": "zelva",
+      "nazev": "Želva",
+      "ilustrace": "doma/ilustrace/zelva.jpg",
+      "pohadka": "doma/kriva_pohadka/zelva.txt",
+      "prepis": null
+    },
+    {
+      "id": "zizala",
+      "nazev": "Žížala",
+      "ilustrace": "doma/ilustrace/zizala.jpg",
+      "pohadka": "doma/kriva_pohadka/zizala.txt",
+      "prepis": null
+    },
+    {
+      "id": "zralok",
+      "nazev": "Žralok",
+      "ilustrace": "doma/ilustrace/zralok.jpg",
+      "pohadka": "doma/kriva_pohadka/zralok.txt",
+      "prepis": null
+    }
+  ],
+  "files": [
+    {
+      "path": "doma/ilustrace/beran.jpg",
+      "git_blob_sha1": "366150f02ab4e2beb60a28346c956246ae10af42",
+      "size": 1033910
+    },
+    {
+      "path": "doma/ilustrace/cap.jpg",
+      "git_blob_sha1": "3c195e1af19da8cb7e477dd52af885587b5d5b19",
+      "size": 1057183
+    },
+    {
+      "path": "doma/ilustrace/chameleon.jpg",
+      "git_blob_sha1": "2d4db860fc013dfb839b44e88afad95c849a5c15",
+      "size": 1236881
+    },
+    {
+      "path": "doma/ilustrace/drak.jpg",
+      "git_blob_sha1": "3976e64c7e3df7b7f7e0b7c2de5369a1d4c7714c",
+      "size": 1255641
+    },
+    {
+      "path": "doma/ilustrace/had.jpg",
+      "git_blob_sha1": "d362053c2874d41da4659cc6e847fad0c8ab0b33",
+      "size": 1009221
+    },
+    {
+      "path": "doma/ilustrace/husy.jpg",
+      "git_blob_sha1": "90911bd12d704f9b447f8cb0d597a71591742033",
+      "size": 825712
+    },
+    {
+      "path": "doma/ilustrace/hvezdice.jpg",
+      "git_blob_sha1": "54f7ad9b8ce6dd314d65afbef3558ef2d7a38ee1",
+      "size": 1244850
+    },
+    {
+      "path": "doma/ilustrace/hyena.jpg",
+      "git_blob_sha1": "bf93ad85d5dc30dacbbe24ab534bb3632a40fbeb",
+      "size": 1137154
+    },
+    {
+      "path": "doma/ilustrace/jednorozec.jpg",
+      "git_blob_sha1": "a09a74346e51cb11e86afdb8fad0c2f7f85b1c80",
+      "size": 1142546
+    },
+    {
+      "path": "doma/ilustrace/kliste.jpg",
+      "git_blob_sha1": "3eb28517f76b758886f8ff921f64a2ae6cf6de4d",
+      "size": 846588
+    },
+    {
+      "path": "doma/ilustrace/kocour.jpg",
+      "git_blob_sha1": "a8473a011386cd17ce6e3998d9a0385fedab3008",
+      "size": 1125755
+    },
+    {
+      "path": "doma/ilustrace/kohout.jpg",
+      "git_blob_sha1": "809321fde303bc0082f158d6adfce172df98478a",
+      "size": 1366838
+    },
+    {
+      "path": "doma/ilustrace/kozel.jpg",
+      "git_blob_sha1": "3482d64754c1112fcb2eeba971cb863d02d8eb53",
+      "size": 1089462
+    },
+    {
+      "path": "doma/ilustrace/kravy.jpg",
+      "git_blob_sha1": "7e6caf747567e3dfe211d4d092a7efde964bfda6",
+      "size": 1057554
+    },
+    {
+      "path": "doma/ilustrace/krokodyl.jpg",
+      "git_blob_sha1": "7957cb247484086e57e8b8fea00ba14c86cdcd89",
+      "size": 1243665
+    },
+    {
+      "path": "doma/ilustrace/lemur.jpg",
+      "git_blob_sha1": "3c74599b80fb640a767f518086c8e8753d1ea083",
+      "size": 1424791
+    },
+    {
+      "path": "doma/ilustrace/liska.jpg",
+      "git_blob_sha1": "ab2a452ed47518e4cef351aca5f4a451bf60e75c",
+      "size": 1367622
+    },
+    {
+      "path": "doma/ilustrace/morsky_konik.jpg",
+      "git_blob_sha1": "8c5c1fcad5d79314b38c3a262332dde54f17f74b",
+      "size": 1034928
+    },
+    {
+      "path": "doma/ilustrace/motyl.jpg",
+      "git_blob_sha1": "e3051bb9f1c89758ede27ca660fadcd78f7efde5",
+      "size": 343689
+    },
+    {
+      "path": "doma/ilustrace/moucha.jpg",
+      "git_blob_sha1": "ec1fda74e27d688aff5f27f6d8a3f149195b8119",
+      "size": 437059
+    },
+    {
+      "path": "doma/ilustrace/mys.jpg",
+      "git_blob_sha1": "d8b8442af3f7de4b901421b427cdea3db7a865fb",
+      "size": 900369
+    },
+    {
+      "path": "doma/ilustrace/netopyr.jpg",
+      "git_blob_sha1": "94c6829dc2e8d68087cd5b985c9df7d0f3cfe62a",
+      "size": 835684
+    },
+    {
+      "path": "doma/ilustrace/osel.jpg",
+      "git_blob_sha1": "9b35e6500af90b1fc915203c79c553fd13e254bc",
+      "size": 1034287
+    },
+    {
+      "path": "doma/ilustrace/panda.jpg",
+      "git_blob_sha1": "205a82e39b52061a3bcc5913c6cb524b6dfcaa18",
+      "size": 1077741
+    },
+    {
+      "path": "doma/ilustrace/parohy.jpg",
+      "git_blob_sha1": "9110912359cee5b7d37ef1a1c5335f16d53bc97c",
+      "size": 1006384
+    },
+    {
+      "path": "doma/ilustrace/pav.jpg",
+      "git_blob_sha1": "702fd5dd832cec53c5f5584c51511d8cd5c63aed",
+      "size": 1231624
+    },
+    {
+      "path": "doma/ilustrace/pavouk.jpg",
+      "git_blob_sha1": "1cfbcccbb2c017813acc89491d9654fe855655ce",
+      "size": 935560
+    },
+    {
+      "path": "doma/ilustrace/plamenak.jpg",
+      "git_blob_sha1": "86979075a37dc91dc9a3e45c0c50c9de8525c877",
+      "size": 1015129
+    },
+    {
+      "path": "doma/ilustrace/prase.jpg",
+      "git_blob_sha1": "c90860b653cf206fb752fc937b217e2ec0fe7e86",
+      "size": 1233266
+    },
+    {
+      "path": "doma/ilustrace/ryba.jpg",
+      "git_blob_sha1": "025d6a0f96d053a8197fcd8bf5c7ab7aff8aba7e",
+      "size": 884077
+    },
+    {
+      "path": "doma/ilustrace/slon.jpg",
+      "git_blob_sha1": "67d2281d8d91e2ce2e608ed6f1e81f4cbf9e7e1e",
+      "size": 1125002
+    },
+    {
+      "path": "doma/ilustrace/tygr.jpg",
+      "git_blob_sha1": "e741d63ee2a62229cbabb158833bf45331e0e354",
+      "size": 964171
+    },
+    {
+      "path": "doma/ilustrace/veverka.jpg",
+      "git_blob_sha1": "116469b3ed94c77d792727f2efca927822d931b6",
+      "size": 1061334
+    },
+    {
+      "path": "doma/ilustrace/vlk.jpg",
+      "git_blob_sha1": "7971d46712dfa6c95e76225cb8555e0228e49c10",
+      "size": 1150231
+    },
+    {
+      "path": "doma/ilustrace/vrabec.jpg",
+      "git_blob_sha1": "eb8c5a184bcb0129ee6941f9c41ca00241219f80",
+      "size": 1358918
+    },
+    {
+      "path": "doma/ilustrace/zajic.jpg",
+      "git_blob_sha1": "9bc874b30cceb28790493e3c525fb485fc5e02ca",
+      "size": 1199664
+    },
+    {
+      "path": "doma/ilustrace/zelva.jpg",
+      "git_blob_sha1": "b014906d26450fd5885c3f34c8f9155220a8ff88",
+      "size": 1228268
+    },
+    {
+      "path": "doma/ilustrace/zizala.jpg",
+      "git_blob_sha1": "cf3f2d18339ee0c178efd8c3663de242756140b8",
+      "size": 981461
+    },
+    {
+      "path": "doma/ilustrace/zralok.jpg",
+      "git_blob_sha1": "e9a47391aa6629948161a5082362d7ef06af6afd",
+      "size": 1094583
+    },
+    {
+      "path": "doma/kriva_pohadka/beran.txt",
+      "git_blob_sha1": "ad71005a2dd75a5027aaa27d4aa2bb81a8cece6f",
+      "size": 2248
+    },
+    {
+      "path": "doma/kriva_pohadka/cap.txt",
+      "git_blob_sha1": "6e3cc558437985f8f3fcccb13c96cfa136ab6fa4",
+      "size": 2506
+    },
+    {
+      "path": "doma/kriva_pohadka/chameleon.txt",
+      "git_blob_sha1": "4ab3d884b77547fdc21cebae99712e802262ca70",
+      "size": 1254
+    },
+    {
+      "path": "doma/kriva_pohadka/drak.txt",
+      "git_blob_sha1": "753de715f11a1c80faf55cea1cf4765f23665a59",
+      "size": 2380
+    },
+    {
+      "path": "doma/kriva_pohadka/had.txt",
+      "git_blob_sha1": "8c57fc4730ba440fae4be3a62260c68dc116cd9e",
+      "size": 2848
+    },
+    {
+      "path": "doma/kriva_pohadka/husy.txt",
+      "git_blob_sha1": "091b13f0902edbed64daf3ea327a2d4c7a86071e",
+      "size": 1826
+    },
+    {
+      "path": "doma/kriva_pohadka/hvezdice.txt",
+      "git_blob_sha1": "706c6f464f3cb689b064eb872b218986da441537",
+      "size": 1695
+    },
+    {
+      "path": "doma/kriva_pohadka/hyeny.txt",
+      "git_blob_sha1": "43857b0ed323d23ace0703408e9dae6745fb8190",
+      "size": 1514
+    },
+    {
+      "path": "doma/kriva_pohadka/jednorozec.txt",
+      "git_blob_sha1": "e07964cbe9a726f07723c0a98c64572697c15a63",
+      "size": 3196
+    },
+    {
+      "path": "doma/kriva_pohadka/kliste.txt",
+      "git_blob_sha1": "5cb8d006b3f1c117355c6085c4ca485f221af080",
+      "size": 1632
+    },
+    {
+      "path": "doma/kriva_pohadka/kocour.txt",
+      "git_blob_sha1": "a77801e74e209519204cfbbbf1b1afe59e7bf5a6",
+      "size": 2459
+    },
+    {
+      "path": "doma/kriva_pohadka/kohout.txt",
+      "git_blob_sha1": "b63da2fcc4f3db14ffe4bd2b11d7ce4117292cc1",
+      "size": 9268
+    },
+    {
+      "path": "doma/kriva_pohadka/kravy.txt",
+      "git_blob_sha1": "50b50f8c7b903315ba1fb165d1c72cb0c6181106",
+      "size": 1952
+    },
+    {
+      "path": "doma/kriva_pohadka/krokodyl.txt",
+      "git_blob_sha1": "ded18daf34cb0eb437370ce59201b72c3176f9c5",
+      "size": 1679
+    },
+    {
+      "path": "doma/kriva_pohadka/lemur.txt",
+      "git_blob_sha1": "c8b0a8facbfcbd7f874f663520c39aab582e44ad",
+      "size": 2002
+    },
+    {
+      "path": "doma/kriva_pohadka/liska.txt",
+      "git_blob_sha1": "e50fcf2ab630aa30d7a947ef5a32c0a92703fe38",
+      "size": 2490
+    },
+    {
+      "path": "doma/kriva_pohadka/morsky_konik.txt",
+      "git_blob_sha1": "06256ccb52733077f16ac7d7f38b24030d20ecd3",
+      "size": 2851
+    },
+    {
+      "path": "doma/kriva_pohadka/motyl.txt",
+      "git_blob_sha1": "509924fc43bb43da8484e8497b57621aef9d75e0",
+      "size": 1974
+    },
+    {
+      "path": "doma/kriva_pohadka/moucha.txt",
+      "git_blob_sha1": "b00298ce1865618bf9ce0c9253b07ef7f78566a9",
+      "size": 3631
+    },
+    {
+      "path": "doma/kriva_pohadka/mys.txt",
+      "git_blob_sha1": "b750d5160835327353bf338628c692ed9c701666",
+      "size": 2740
+    },
+    {
+      "path": "doma/kriva_pohadka/netopyr.txt",
+      "git_blob_sha1": "04bbdbbaef3364aca9ef78094b45faff0a24ecc4",
+      "size": 1491
+    },
+    {
+      "path": "doma/kriva_pohadka/osel.txt",
+      "git_blob_sha1": "0cc35169f40c3fd1c2e0373db42e25ef665aff4c",
+      "size": 2025
+    },
+    {
+      "path": "doma/kriva_pohadka/panda.txt",
+      "git_blob_sha1": "808efd5f9a392fc2bc6859925625304a37ec8189",
+      "size": 10637
+    },
+    {
+      "path": "doma/kriva_pohadka/parohy.txt",
+      "git_blob_sha1": "4ddb01431b89fdd3e0ac65bcb2be1f9d87968b4a",
+      "size": 1522
+    },
+    {
+      "path": "doma/kriva_pohadka/pav.txt",
+      "git_blob_sha1": "88c82ade3a036e6b4b1ba88f8b51ea2836512650",
+      "size": 1374
+    },
+    {
+      "path": "doma/kriva_pohadka/pavouk.txt",
+      "git_blob_sha1": "ddd7605738b1ae8e0718b62bd29cc2a15631e99f",
+      "size": 1933
+    },
+    {
+      "path": "doma/kriva_pohadka/plamenak.txt",
+      "git_blob_sha1": "daeceb515f47f8a68fa6496ebc08af2160759dc8",
+      "size": 2226
+    },
+    {
+      "path": "doma/kriva_pohadka/prase.txt",
+      "git_blob_sha1": "11ff0f1916e9ae9878274791dbadd14df76c270d",
+      "size": 2460
+    },
+    {
+      "path": "doma/kriva_pohadka/ryba.txt",
+      "git_blob_sha1": "c1fb1bf4df2e56c667cd1a19113409a726cbc001",
+      "size": 2683
+    },
+    {
+      "path": "doma/kriva_pohadka/slon.txt",
+      "git_blob_sha1": "b5dd4d024ec50e0972feabfc0b8034f4e12cc3df",
+      "size": 1366
+    },
+    {
+      "path": "doma/kriva_pohadka/snek.txt",
+      "git_blob_sha1": "5260994cd6c7de6eb7c62510e382237ed63ae3ca",
+      "size": 2219
+    },
+    {
+      "path": "doma/kriva_pohadka/tygr.txt",
+      "git_blob_sha1": "95ad851006415fb149ded3043cc7f41e94f245e0",
+      "size": 2273
+    },
+    {
+      "path": "doma/kriva_pohadka/veverka.txt",
+      "git_blob_sha1": "bc12cce2558fcdb322ea4859a77251daad050290",
+      "size": 2562
+    },
+    {
+      "path": "doma/kriva_pohadka/vlk.txt",
+      "git_blob_sha1": "808efd5f9a392fc2bc6859925625304a37ec8189",
+      "size": 10637
+    },
+    {
+      "path": "doma/kriva_pohadka/vrabec.txt",
+      "git_blob_sha1": "67271c9fb391766d85c4a521e61e3281b0ff9e2c",
+      "size": 1283
+    },
+    {
+      "path": "doma/kriva_pohadka/zajic.txt",
+      "git_blob_sha1": "5adc261f1c02901f58d8b7917faff4cfd0aa6d00",
+      "size": 3334
+    },
+    {
+      "path": "doma/kriva_pohadka/zelva.txt",
+      "git_blob_sha1": "8329a97ada5f5bf0fbca015662162e363c7984f4",
+      "size": 2882
+    },
+    {
+      "path": "doma/kriva_pohadka/zizala.txt",
+      "git_blob_sha1": "ff35caf79951e09bde2682a635e972d3580a4ec3",
+      "size": 509
+    },
+    {
+      "path": "doma/kriva_pohadka/zralok.txt",
+      "git_blob_sha1": "05cc87e0d49813f4b08cddfd3d56a875944e0458",
+      "size": 1782
+    }
+  ],
+  "notes": [
+    "Hyeny: ilustrace hyena.jpg, text hyeny.txt; zachovány původní názvy.",
+    "Panda a Vlk mají společnou původní pohádku (identický obsah dvou souborů).",
+    "Původní tři texty ve Významotvorbě zachovány; games_gen obsahuje jejich jiné verze.",
+    "Kozel nemá doloženou samostatnou pohádku; games_gen karty.json jej výslovně eviduje jako tool-only-no-source-story.",
+    "Přepisy kresleného textu zatím nedoloženy."
+  ]
+}
